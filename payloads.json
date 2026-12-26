@@ -1,14 +1,18 @@
 
 {
-  "name": "PS5 Payloads Private",
+  "repository": "PS5-Payloads",
   "platform": "PlayStation 5",
+  "version": "1.0.0",
   "payloads": [
     {
       "name": "kstuff-ng",
       "filename": "kstuff-ng-14.40-14.42.elf",
+      "path": "payloads/kstuff-ng-14.40-14.42.elf",
       "format": "ELF",
-      "firmware": "14.40-14.42",
-      "category": "research",
+      "firmware": [
+        "14.40",
+        "14.42"
+      ],
       "status": "documented"
     }
   ]
